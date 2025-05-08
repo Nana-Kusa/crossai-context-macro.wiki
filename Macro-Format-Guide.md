@@ -52,6 +52,11 @@ The following prompt was tested with **Gemini 2.5 Flash** to define the Denbun M
 > Is there anything else I can help you with?
 
 This confirms that **Gemini 2.5 Flash successfully recognizes and remembers** the Denbun Macro format, and can apply it in subsequent interactions.
+---
+> ⚠️ Note about Gemini memory:
+>
+> While Gemini 2.5 Flash may respond as if it has "memorized" a macro structure, this does not guarantee persistent memory across sessions. 
+> To ensure consistent behavior, always paste the macro again in new threads.
 
 ---
 
