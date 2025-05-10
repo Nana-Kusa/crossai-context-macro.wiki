@@ -14,6 +14,14 @@ Purpose:{
 ~~~
 <details>
 <summary>Japanese Denbun macro here.</summary>
+<pre>
+#伝文_ラベル:{  
+  セクション名:{  
+    論点1=内容;  
+    論点2=内容;  
+  };  
+}  
+</pre>
 </details>
 ## Step 2: Use it in your prompt
 
