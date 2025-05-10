@@ -12,7 +12,9 @@ Purpose:{
 };
 }
 ~~~
-
+<details>
+<summary>Japanese Denbun macro here.</summary>
+</details>
 ## Step 2: Use it in your prompt
 
 Follow with a request like:
