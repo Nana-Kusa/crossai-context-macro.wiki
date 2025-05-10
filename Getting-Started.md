@@ -23,6 +23,7 @@ Purpose:{
 }  
 </pre>
 </details>
+
 ## Step 2: Use it in your prompt
 
 Follow with a request like:
